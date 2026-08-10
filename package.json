@@ -1,0 +1,29 @@
+{
+  "name": "gemini-batch-cleaner",
+  "version": "1.0.0",
+  "description": "browser extension built as a productivity tool to help automate batch cleaning and management of your Google Gemini conversation history.",
+  "homepage": "https://github.com/Steph0/gemini-batch-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/Steph0/gemini-batch-cleaner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Steph0/gemini-batch-cleaner.git"
+  },
+  "license": "MIT",
+  "author": "Steph0",
+  "type": "module",
+  "main": "entrypoints/background.ts",
+  "scripts": {
+    "dev": "wxt", 
+    "dev:firefox": "wxt -b firefox", 
+    "build": "wxt build", 
+    "build:firefox": "wxt build -b firefox", 
+    "zip": "wxt zip", 
+    "zip:firefox": "wxt zip -b firefox", 
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "wxt": "^0.21.3"
+  }
+}
